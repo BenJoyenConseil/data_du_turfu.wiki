@@ -18,7 +18,7 @@ Avec son titre de blockbuster américain, il a apporté une grande dose d'analys
 Constant l'annonçait en conclusion de la BOF "les vrais sujets de R&D sur le Machine Learning seront les sujets de ML liés à l'IT", et le domaine a bien avancé en 1 an : 
 
 * Une nouvelle conf est apparue, SysML, Google & cie, se concentre sur des papiers et de la recherche "à la croisée entre systèmes et machine learning" 
-1. pleins de nouveaux papiers, notamment celui sur SageDB qui résume l'évolution de toute une année de la communauté scientifique
+* pleins de nouveaux papiers, notamment celui sur SageDB qui résume l'évolution de toute une année de la communauté scientifique
 
 
 Tim Kraska et Alex Beutel en ont remis une couche, après avoir co-écrit le papier orignal sur le Learned Index, ils ont travaillé cette année sur SageDB. En reprenant le concept du premier (les indexes inférés par ML), ils ont conçu une base de donnée qui utilise les Learned Index, le workload
