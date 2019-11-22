@@ -1,4 +1,4 @@
-mar. 8 jan. 2019
+lun. 10 dec. 2018
 
 Il y a un petit peu plus d'un an, une bombe arrivait dans l'univers des BDDs, un papier sur les structures d'index inférées par Machine Learning : The Case of Learned Index Structures
 
