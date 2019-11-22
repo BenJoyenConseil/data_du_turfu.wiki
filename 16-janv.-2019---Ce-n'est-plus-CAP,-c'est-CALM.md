@@ -1,4 +1,4 @@
-16 janv. 2019 12:13
+16 janv. 2019
 
 Petite évolution dans le monde de la data distribuée, avant on comparait les systèmes à l'aide du théorème de CAP (grandement critiqué ces 10 dernières années => BOF BTO).
 
